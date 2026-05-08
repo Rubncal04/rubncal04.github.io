@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Georgia', serif; color: #1a1a1a; background: #f4f4f4; padding: 30px; }
+  .page { background: #fff; max-width: 800px; margin: 0 auto; padding: 50px 55px; box-shadow: 0 2px 12px rgba(0,0,0,0.12); }
+
+  .header { border-bottom: 3px solid #1a3a5c; padding-bottom: 20px; margin-bottom: 24px; }
+  .name { font-size: 28px; font-weight: bold; color: #1a3a5c; letter-spacing: 1px; text-transform: uppercase; }
+  .title { font-size: 14px; color: #555; margin-top: 4px; letter-spacing: 0.5px; }
+  .contact { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 12px 20px; font-size: 12px; color: #444; }
+  .contact span::before { content: '• '; color: #1a3a5c; }
+
+  .section { margin-bottom: 22px; }
+  .section-title {
+    font-size: 13px; font-weight: bold; color: #1a3a5c;
+    text-transform: uppercase; letter-spacing: 1.5px;
+    border-bottom: 1.5px solid #c8d8e8; padding-bottom: 4px; margin-bottom: 12px;
+  }
+
+  .profile p { font-size: 13px; line-height: 1.75; color: #333; }
+
+  .job { margin-bottom: 18px; }
+  .job-header { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-title { font-size: 13.5px; font-weight: bold; color: #1a1a1a; }
+  .job-date { font-size: 11.5px; color: #666; white-space: nowrap; }
+  .job-company { font-size: 12.5px; color: #1a3a5c; margin: 2px 0 6px; font-style: italic; }
+  .job ul { padding-left: 18px; }
+  .job li { font-size: 12.5px; line-height: 1.65; color: #333; margin-bottom: 3px; }
+  .stack { font-size: 12px; color: #444; margin-top: 6px; }
+  .stack strong { color: #1a3a5c; }
+
+  .edu-item { margin-bottom: 10px; }
+  .edu-degree { font-size: 13px; font-weight: bold; }
+  .edu-school { font-size: 12px; color: #1a3a5c; font-style: italic; }
+
+  .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 30px; }
+  .skill-category { font-size: 12px; }
+  .skill-label { font-weight: bold; color: #1a3a5c; }
+
+  .lang-row { display: flex; gap: 30px; font-size: 12.5px; }
+  .lang strong { color: #1a1a1a; }
+  .lang span { color: #555; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { box-shadow: none; padding: 30px 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="name">Rubén Gómez Calderón</div>
+    <div class="title">Backend Developer</div>
+    <div class="contact">
+      <span>rubncal.9501@gmail.com</span>
+      <span>+57 315 217 4336</span>
+      <span>linkedin.com/in/ruben-gomez-cal</span>
+      <span>github.com/Rubncal04</span>
+      <span>Colombia</span>
+    </div>
+  </div>
+
+  <div class="section profile">
+    <div class="section-title">Professional Profile</div>
+    <p>Highly motivated Backend Developer with a strong passion for building scalable, secure, and high-performance web applications. Experienced in API development, database management, and cloud infrastructure. Proven ability to collaborate effectively within cross-functional teams, consistently applying best practices and clean code principles. Committed to continuous learning and delivering innovative technical solutions that drive real business value.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Backend Developer</div>
+        <div class="job-date">Apr 2023 – Present</div>
+      </div>
+      <div class="job-company">MCA Systems · Colombia</div>
+      <ul>
+        <li>Enhanced platform capabilities by designing and integrating new backend functionalities to meet evolving business requirements.</li>
+        <li>Implemented robust security measures and ensured the integrity and consistency of production databases.</li>
+        <li>Collaborated closely with cross-functional teams to deliver scalable web applications while upholding high coding standards.</li>
+        <li>Drove continuous improvement initiatives, optimizing system performance and overall user experience.</li>
+      </ul>
+      <div class="stack"><strong>Stack:</strong> Node.js, GraphQL, REST, Golang, MongoDB, Docker, Rails, PostgreSQL, Sequelize, GitHub Actions, Microservices, AWS, AWS Lambdas</div>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Backend Developer</div>
+        <div class="job-date">Sept 2022 – Mar 2026</div>
+      </div>
+      <div class="job-company">Korner · Colombia</div>
+      <ul>
+        <li>Maintained and enhanced core application functionalities, ensuring optimal performance, scalability, and reliability.</li>
+        <li>Debugged critical issues, implemented feature updates, and integrated new services while safeguarding application security and database integrity.</li>
+        <li>Contributed to delivering high-quality, reliable solutions through continuous improvement, code reviews, and proactive problem-solving.</li>
+      </ul>
+      <div class="stack"><strong>Stack:</strong> Ruby on Rails, Redis, PostgreSQL, REST API, RSpec</div>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Software Developer</div>
+        <div class="job-date">Apr 2022 – Sept 2022</div>
+      </div>
+      <div class="job-company">Naowee · Colombia</div>
+      <ul>
+        <li>Developed backend features and provided frontend support for local client projects within a collaborative team environment.</li>
+        <li>Applied best practices such as SOLID principles and clean architecture throughout the development lifecycle.</li>
+        <li>Participated in team coordination to ensure timely delivery and quality standards.</li>
+      </ul>
+      <div class="stack"><strong>Stack:</strong> Laravel, MySQL, HTML, CSS, Bootstrap</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <div class="skill-category"><span class="skill-label">Languages: </span>Ruby, Golang, JavaScript, SQL</div>
+      <div class="skill-category"><span class="skill-label">Frameworks: </span>Ruby on Rails, Node.js, Laravel</div>
+      <div class="skill-category"><span class="skill-label">APIs: </span>REST, GraphQL</div>
+      <div class="skill-category"><span class="skill-label">Databases: </span>PostgreSQL, MongoDB, MySQL, Redis</div>
+      <div class="skill-category"><span class="skill-label">Cloud & DevOps: </span>AWS, AWS Lambdas, Docker, GitHub Actions</div>
+      <div class="skill-category"><span class="skill-label">Best Practices: </span>SOLID, TDD (RSpec), Microservices, Git</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Education & Training</div>
+    <div class="edu-item">
+      <div class="edu-degree">Software Development</div>
+      <div class="edu-school">SENA</div>
+    </div>
+    <div class="edu-item">
+      <div class="edu-degree">Basic Programming</div>
+      <div class="edu-school">Platzi</div>
+    </div>
+    <div class="edu-item">
+      <div class="edu-degree">Object-Oriented Programming with Golang</div>
+      <div class="edu-school">Platzi</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Languages</div>
+    <div class="lang-row">
+      <div class="lang"><strong>Spanish</strong> <span>– Native</span></div>
+      <div class="lang"><strong>English</strong> <span>– Professional working proficiency</span></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
